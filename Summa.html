@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketCart | Professional Storefront</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="header">
+      <div class="brand">MarketCart</div>
+      <nav class="nav">
+        <a href="#featured">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="badge" id="cartCount">0</span>
+        <button class="btn btn-secondary" onclick="document.getElementById('searchInput').focus()">Search</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Modern marketplace design</p>
+        <h1>Shop premium products with a polished shopping experience.</h1>
+        <p>Discover the best deals on electronics, home goods, fashion, and more � all in one beautiful storefront.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">Browse products</a>
+          <a class="btn btn-secondary" href="#checkout">Checkout</a>
+        </div>
+      </div>
+      <div class="overview-panel">
+        <div class="overview-card">
+          <h3>Trusted quality</h3>
+          <p>Curated product selection from top brands with fast delivery and easy returns.</p>
+        </div>
+        <div class="overview-card">
+          <h3>Seamless checkout</h3>
+          <p>Quick order summary, secure payment form, and live cart totals in one place.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-bar">
+      <input id="searchInput" type="search" placeholder="Search for products, categories, or brands" />
+      <button id="searchButton" class="btn btn-primary">Search</button>
+    </section>
+
+    <section id="featured" class="section">
+      <div class="section-header">
+        <div>
+          <h2>Featured products</h2>
+          <p>High-demand items selected for a premium shopping experience.</p>
+        </div>
+      </div>
+      <div id="productGrid" class="grid product-grid"></div>
+    </section>
+
+    <section class="offer-banner">
+      <div>
+        <h3>Exclusive seasonal sale</h3>
+        <p>Save up to 30% across laptops, home essentials, and fitness gear.</p>
+      </div>
+      <a class="btn btn-primary" href="#featured">Shop deals</a>
+    </section>
+
+    <section id="checkout" class="checkout-section">
+      <div class="checkout-panel">
+        <h3>Checkout</h3>
+        <form id="checkoutForm">
+          <div class="form-group">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="address">Shipping address</label>
+            <textarea id="address" name="address" rows="4" placeholder="123 Market St, City, Country" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="paymentMethod">Payment method</label>
+            <select id="paymentMethod" name="paymentMethod" required>
+              <option value="">Select a method</option>
+              <option value="card">Credit card</option>
+              <option value="paypal">PayPal</option>
+              <option value="bank">Bank transfer</option>
+            </select>
+          </div>
+          <button type="submit" id="placeOrderButton" class="checkout-button">Place order</button>
+        </form>
+      </div>
+      <aside class="checkout-panel">
+        <h3>Order summary</h3>
+        <div id="cartItems" class="order-summary"></div>
+        <div class="order-summary">
+          <div class="summary-item">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">$0.00</strong>
+          </div>
+          <div class="summary-item">
+            <span>Shipping</span>
+            <strong id="cartShipping">$0.00</strong>
+          </div>
+          <div class="summary-item">
+            <span>Total</span>
+            <strong id="cartTotal">$0.00</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <p>MarketCart � professional storefront demo for storefront design and checkout flow.</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
